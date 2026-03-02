@@ -1,0 +1,252 @@
+/* Include the padding and border in an element's total width and height */
+* {
+    box-sizing: border-box;
+  }
+  
+  /* Remove margins and padding from the list */
+  ul {
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Style the list items */
+  ul li {
+    cursor: pointer;
+    position: relative;
+    padding: 12px 8px 12px 40px;
+    background: #eee;
+    font-size: 18px;
+    transition: 0.2s;
+  
+    /* make the list items unselectable */
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+  }
+  
+  /* Set all odd list items to a different color (zebra-stripes) */
+  ul li:nth-child(odd) {
+    background: #f9f9f9;
+  }
+  
+  /* Darker background-color on hover */
+  ul li:hover {
+    background: #ddd;
+  }
+  
+  /* When clicked on, add a background color and strike out text */
+  ul li.checked {
+    background: #79ca79;
+    color: #fff;
+    text-decoration: line-through;
+  }
+  
+  /* Add a "checked" mark when clicked on */
+  ul li.checked::before {
+    content: '';
+    position: absolute;
+    border-color: #fff;
+    border-style: solid;
+    border-width: 0 2px 2px 0;
+    top: 10px;
+    left: 16px;
+    transform: rotate(45deg);
+    height: 15px;
+    width: 7px;
+  }
+  
+  /* Style the close button */
+  .close {
+    position: absolute;
+    right: 0;
+    top: 0;
+    padding: 12px 16px 12px 16px;
+  }
+  
+  .close:hover {
+    background-color: #f44336;
+    color: white;
+  }
+  
+  /* Style the header */
+  .header {
+    background-image: url("../assets/header-pic1.png");
+    padding: 30px 40px;
+    color: white;
+    text-align: center;
+  }
+  
+  /* Clear floats after the header */
+  .header:after {
+    content: "";
+    display: table;
+    clear: both;
+    
+  }
+  
+  /* Style the input */
+  .inputBox {
+    margin: 0;
+    border: 1px solid blue;
+    border-radius: 0;
+    width: 75%;
+    padding: 10px;
+    float: left;
+    font-size: 16px;
+  }
+
+  .inputModel {
+    margin: 0;
+    padding: 10px;
+    font-size: 16px;
+  }
+
+  
+  /* Style the "Add" button */
+  .addBtn {
+    padding: 10px;
+    width: 25%;
+   
+    color: white;
+    float: left;
+    text-align: center;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 0;
+    
+  }
+  
+  .addBtn:hover {
+    background-color: #06f1ab;
+  }
+  .list-item-container {
+    /* display: flex; */
+    align-items: center;
+    /* justify-content:left; */
+    /* text-align: right; */
+    
+  }
+ 
+.form-check-input {
+    margin: 10px;
+    width: 10px;
+    border: #91eb1d solid 2px;
+    margin-right: 10px;
+}
+
+.form-check-label{
+    margin: 10px;
+}
+
+.button-container {
+  margin-right: 10px;
+  display: inline-block; 
+  flex-direction: row;
+  float: right;
+  margin-right: 32px;
+}
+
+.btn-edit,
+.btn-remove {
+  margin-bottom: 5px; /* Adjust spacing between buttons if needed */
+}
+
+.checked {
+  color:red;
+}
+.strikethrough {
+  text-decoration: line-through;
+}
+
+/*delete button*/
+.icon-button {
+  border: none; /* Remove border */
+  background: none; /* Remove background */
+  padding: 5px; /* Remove padding */
+  color: #ee212b; /* Change color (e.g., red for delete) */
+  font-size: 1.5rem; /* Change size (e.g., 2rem for larger icon) */
+  cursor: pointer; /* Show pointer cursor on hover */
+}
+
+.icon-button:hover {
+  color: #e662a4; /* Darker red on hover */
+}
+
+.icon-button i {
+  vertical-align: middle; /* Align icon vertically in the middle if needed */
+}
+
+.icon-edit {
+  border: none; /* Remove border */
+  background: none; /* Remove background */
+  padding: 5px; /* Remove padding */
+  color: #2169ee; /* Change color (e.g., red for delete) */
+  font-size: 1.5rem; /* Change size (e.g., 2rem for larger icon) */
+  cursor: pointer; /* Show pointer cursor on hover */
+}
+
+.stats-icon{
+  border: none; /* Remove border */
+  background: none; /* Remove background */
+  
+  font-size: 1.2rem; /* Change size (e.g., 2rem for larger icon) */
+}
+
+.stats-container {
+  display: flex;
+  justify-content: center;  /* Center horizontally */
+  /* align-items: center;  */
+  flex-direction: row;      /* Ensure items are in a row */
+  gap: 10px;                /* Optional: Adds space between the paragraphs */
+  /* height: 100vh;            */
+  margin-left: 0px;
+}
+ 
+/* p{
+  float:right;
+  
+ } */
+
+ #myDIV {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px; /* Add some padding for better spacing */
+  text-align: center; /* Center text within header */
+  border: 1px solid purple;
+}
+
+/* .stat-button{
+  border-radius: 5px;
+  background: transparent;
+  border: 1px solid white;
+  padding-top: 5px;
+  width:70%;
+} */
+
+.stats-container{
+  margin-top: 12px;
+}
+
+.transparentBtn{
+  border-radius: 4px;
+  background: transparent;
+}
+
+.color-blue{
+  border: 1px solid blue;
+  color:blue;
+}
+
+.color-green{
+  border: 1px solid green;
+  color: green;
+}
+
+.color-red{
+  border: 1px solid red;
+  color: red;
+}
+
